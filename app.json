@@ -1,0 +1,36 @@
+{
+  "id": "890628f0-c5ea-4b39-aaf0-8877ed8e7c9f",
+  "name": "DarrahModifications",
+  "publisher": "iCepts Technology Group Inc",
+  "version": "1.1.0.36",
+  "runtime": "14.0",
+  "target": "Cloud",
+  "application": "25.0.0.0",
+  "platform": "27.0.48224.0",
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true,
+    "applyToDevExtension": false
+  },
+  "features": [
+    "TranslationFile",
+    "NoImplicitWith"
+  ],
+  "dependencies": [
+
+    {
+      "id": "7a129d06-5fd6-4fb6-b82b-0bf539c779d0",
+      "name": "_Exclude_Bank Deposits",
+      "version": "22.0.0.0",
+      "publisher": "Microsoft"
+    }
+  
+  ],
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 50999
+    }
+  ]
+}

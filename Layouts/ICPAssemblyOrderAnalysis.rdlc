@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="reportDate">
+          <DataField>reportDate</DataField>
+        </Field>
+        <Field Name="UserNameText">
+          <DataField>UserNameText</DataField>
+        </Field>
+        <Field Name="AssemblyNo">
+          <DataField>AssemblyNo</DataField>
+        </Field>
+        <Field Name="AssembletoOrder">
+          <DataField>AssembletoOrder</DataField>
+        </Field>
+        <Field Name="ItemNo">
+          <DataField>ItemNo</DataField>
+        </Field>
+        <Field Name="PostingDate">
+          <DataField>PostingDate</DataField>
+        </Field>
+        <Field Name="AONo">
+          <DataField>AONo</DataField>
+        </Field>
+        <Field Name="AsmblyQty">
+          <DataField>AsmblyQty</DataField>
+        </Field>
+        <Field Name="AsmblyQtyFormat">
+          <DataField>AsmblyQtyFormat</DataField>
+        </Field>
+        <Field Name="AssemType">
+          <DataField>AssemType</DataField>
+        </Field>
+        <Field Name="SaleOrdNo">
+          <DataField>SaleOrdNo</DataField>
+        </Field>
+        <Field Name="CustomerSell2Name">
+          <DataField>CustomerSell2Name</DataField>
+        </Field>
+        <Field Name="LaborHours">
+          <DataField>LaborHours</DataField>
+        </Field>
+        <Field Name="LaborHoursFormat">
+          <DataField>LaborHoursFormat</DataField>
+        </Field>
+        <Field Name="MachineHours">
+          <DataField>MachineHours</DataField>
+        </Field>
+        <Field Name="MachineHoursFormat">
+          <DataField>MachineHoursFormat</DataField>
+        </Field>
+        <Field Name="OutsideServQty">
+          <DataField>OutsideServQty</DataField>
+        </Field>
+        <Field Name="OutsideServQtyFormat">
+          <DataField>OutsideServQtyFormat</DataField>
+        </Field>
+        <Field Name="LaborAmount">
+          <DataField>LaborAmount</DataField>
+        </Field>
+        <Field Name="LaborAmountFormat">
+          <DataField>LaborAmountFormat</DataField>
+        </Field>
+        <Field Name="MachineAmount">
+          <DataField>MachineAmount</DataField>
+        </Field>
+        <Field Name="MachineAmountFormat">
+          <DataField>MachineAmountFormat</DataField>
+        </Field>
+        <Field Name="OutsideServAmt">
+          <DataField>OutsideServAmt</DataField>
+        </Field>
+        <Field Name="OutsideServAmtFormat">
+          <DataField>OutsideServAmtFormat</DataField>
+        </Field>
+        <Field Name="OverHead">
+          <DataField>OverHead</DataField>
+        </Field>
+        <Field Name="OverHeadFormat">
+          <DataField>OverHeadFormat</DataField>
+        </Field>
+        <Field Name="TransportAmt">
+          <DataField>TransportAmt</DataField>
+        </Field>
+        <Field Name="TransportAmtFormat">
+          <DataField>TransportAmtFormat</DataField>
+        </Field>
+        <Field Name="ComponentAmt">
+          <DataField>ComponentAmt</DataField>
+        </Field>
+        <Field Name="ComponentAmtFormat">
+          <DataField>ComponentAmtFormat</DataField>
+        </Field>
+        <Field Name="TotalAssmOrd">
+          <DataField>TotalAssmOrd</DataField>
+        </Field>
+        <Field Name="TotalAssmOrdFormat">
+          <DataField>TotalAssmOrdFormat</DataField>
+        </Field>
+        <Field Name="TotalItemAmtExclTax">
+          <DataField>TotalItemAmtExclTax</DataField>
+        </Field>
+        <Field Name="TotalItemAmtExclTaxFormat">
+          <DataField>TotalItemAmtExclTaxFormat</DataField>
+        </Field>
+        <Field Name="TotalItemQtySold">
+          <DataField>TotalItemQtySold</DataField>
+        </Field>
+        <Field Name="TotalItemQtySoldFormat">
+          <DataField>TotalItemQtySoldFormat</DataField>
+        </Field>
+        <Field Name="ItemTotalCost">
+          <DataField>ItemTotalCost</DataField>
+        </Field>
+        <Field Name="ItemTotalCostFormat">
+          <DataField>ItemTotalCostFormat</DataField>
+        </Field>
+        <Field Name="TotalActualCost">
+          <DataField>TotalActualCost</DataField>
+        </Field>
+        <Field Name="TotalActualCostFormat">
+          <DataField>TotalActualCostFormat</DataField>
+        </Field>
+        <Field Name="CostPerPcs">
+          <DataField>CostPerPcs</DataField>
+        </Field>
+        <Field Name="CostPerPcsFormat">
+          <DataField>CostPerPcsFormat</DataField>
+        </Field>
+        <Field Name="ProfitAmt">
+          <DataField>ProfitAmt</DataField>
+        </Field>
+        <Field Name="ProfitAmtFormat">
+          <DataField>ProfitAmtFormat</DataField>
+        </Field>
+        <Field Name="ProfitMargin">
+          <DataField>ProfitMargin</DataField>
+        </Field>
+        <Field Name="ProfitMarginFormat">
+          <DataField>ProfitMarginFormat</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>
